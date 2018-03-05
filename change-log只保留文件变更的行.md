@@ -1,0 +1,1 @@
+egrep '^[^$|^commit|^parent]' changelog.xml|awk '(NF==6)'  
