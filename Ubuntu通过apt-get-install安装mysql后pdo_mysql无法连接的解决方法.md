@@ -1,0 +1,3 @@
+首先查看mysql.user表你所用的用户是否使用的是localhost进行连接的。
+
+这类问题一般都是因为mysql.user表里用户连接mysql的时候用的是127.0.0.1进行的授权，所以只需更改你的程序配置文件或者修改mysql.user表的用户访问授权到localhost.
