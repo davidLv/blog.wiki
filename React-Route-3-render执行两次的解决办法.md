@@ -1,3 +1,4 @@
+`
 class App extends React.Component {
     /**
      * Avoid to involke the render method twice
@@ -19,3 +20,4 @@ class App extends React.Component {
         );
     }
 }
+`
