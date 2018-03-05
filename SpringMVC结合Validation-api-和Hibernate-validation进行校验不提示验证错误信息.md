@@ -2,5 +2,4 @@
 
 
 
-[java] view plain copy
 public String login(@Validated @ModelAttribute("user") User user, BindingResult errors)  
